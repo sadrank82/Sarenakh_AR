@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5243594674657511750
+  m_GuidHigh: 3501703050644568728
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4658583124178002602
+      m_GuidHigh: 6541227590132201882
+    m_SerializedTextureGuid:
+      m_GuidLow: 13057090947523938093
+      m_GuidHigh: 12324250121043876616
+    m_Size: {x: 0.1, y: 0.14145161}
+    m_SpecifySize: 1
+    m_Name: Murder_File
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5416218479557088440
+      m_GuidHigh: 8756248246328678286
+    m_SerializedTextureGuid:
+      m_GuidLow: 12787027846839862205
+      m_GuidHigh: 15884778124480333835
+    m_Size: {x: 0.1, y: 0.14145161}
+    m_SpecifySize: 1
+    m_Name: Crumpled_Paper
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4998392882602029075
+      m_GuidHigh: 3257887522714484609
+    m_SerializedTextureGuid:
+      m_GuidLow: 8346322015658134760
+      m_GuidHigh: 5892933427652959866
+    m_Size: {x: 0.1, y: 0.14475627}
+    m_SpecifySize: 1
+    m_Name: Safebox
+    m_Texture: {fileID: 0}
